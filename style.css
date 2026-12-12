@@ -23,6 +23,20 @@ button:focus-visible, a:focus-visible {
   outline: 3px solid #b65700; outline-offset: 3px;
 }
 .pesan { white-space: pre-wrap; }
+.daftar-php {
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #ccd7dd;
+}
+.daftar-php ul {
+  margin: 8px 0 0;
+  padding-left: 24px;
+}
+.daftar-php a {
+  color: #08707c;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
 @media (max-width: 480px) {
   body { padding: 12px; }
   main { margin: 12px auto; padding: 16px; }
