@@ -1,8 +1,8 @@
 # Buku Tamu Kampus
 
 ## Identitas
-Nama: [ISI NAMA ANDA]
-NIM: [ISI NIM ANDA]
+Nama: Royen Hamonangan Parhusip
+NIM: A12.2025.07330
 Tema: Buku Tamu
 
 ## Tujuan dan batas
